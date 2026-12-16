@@ -1,176 +1,104 @@
-<!DOCTYPE html>
-<!-- saved from url=(0048)https://peckkie.github.io/Concealed_Gun_webpage/ -->
-<html><head lang="en"><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-    
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>LegalBERT-th</title>
-    <link rel="icon" type="image/png" href="./LegalDoc/LegalBERTth_new_2.png">
-    <link rel="stylesheet" href="./LegalDoc/font-awesome.min.css">
-    <link rel="stylesheet" href="./LegalDoc/codemirror.min.css">
-    <link rel="stylesheet" href="./LegalDoc/app.css">
-    <link rel="stylesheet" href="./LegalDoc/bootstrap.min.css">
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Moire Project | Bone Age Assessment</title>
+<link rel="stylesheet" href="static/style.css">
+<script defer src="static/main.js"></script>
 </head>
 <body>
-    <div class="container" id="main">
-        <div class="row">
-            <h1 class="col-md-12 text-center">
-                Development of NLP Dataset and Machine Leaning Model <br> 
-                for Identifying Type of Law of Post in Legal Webboards <br>
-            </h1>
-        </div>
-        <div class="row">
-            <div class="col-md-12 text-center">
-                <ul class="list-inline">
-                    <li>
-                        <a href="https://www.linkedin.com/in/kannika-wiratchawa-1813941b4/">
-                            Kannika Wiratchawa
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/Tanutcha1998/NSC_23p32i0021">
-                            Tanutcha Khunthong
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://vi-lab-th.github.io/"> Thanapong Intharah </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2 text-center">
-                <ul class="nav nav-pills nav-justified">
-                    <li>
-                        <a href="https://drive.google.com/file/d/1R1IlQuRROXSmD9H0F27FMBciYyRV9W-P/view?usp=sharing">
-                            <img src="./LegalDoc/paper.png" height="120px"><br>
-                            <h4><strong>Report (ECTI-CON 2021)</strong></h4>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://youtu.be/2fJLpExOQtM&amp;feature=youtu.be"> 
-                            <img src="./LegalDoc/youtube_icon_dark.png" height="120px"><br>
-                            <h4><strong>Presentation Video</strong></h4>
-                        </a>
-                    </li>
-                    <li>
-                        <a href="https://github.com/WiratchawaKannika/bert/tree/master/LegalBERT-th">
-                            <img src="./LegalDoc/github_pad.png" height="120px"><br>
-                            <h4><strong>Code</strong></h4>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2">
-                <h3>Example Results: WebApp(Prototype)</h3>
-                <hr>
-                <video id="v0" width="100%" autoplay="" loop="" muted="" controls="">
-                    <source src="./LegalDoc/WebApp_Prototype.mp4" type="video/mp4">
-                </video>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2">
-                <h3>Abstract</h3>
-                <hr>
-                <br> 
-                <img src="./LegalDoc/storyboard_new.png" class="img-responsive" alt="overview"><br>
-                <br> 
-                <p class="text-justify">
-                       Law are regulations for controlling people so that they behave in the same way,and there would be the peace in countries. 
-                    When everyone knew his rights, duties, and limits, he could do along the laws, there wouldn’t be the encroachment or the infraction against others’ rights.
-                    At present, a large number of people in Thailand do not know the laws or understand the process of judgement.
-                    When they had problems, they always asked for advices from Q&A board about laws on the internet and searched advices through Google or Search Engine instead of consulting lawyers directly.
-                    When users asked many legislative problems on Q&A web board, these problems are not categorized. 
-                    So respondents will have difficult time answering the questions. Moreover, It will be hard for the people who want to study about other Q&A to find the topic they interested in. 
-                    <br> 
-                    &emsp;&emsp;We found that there were not any data set about Thai laws in the form of questions and answers which can be used in the development Machine Learning Model. 
-                    The only current dataset about Thai laws is the laws in Act of Parliament, which developed by PyThaiNLP team.
-                    Hence, we would like to develop a data set in the form of questions and answers for language processing of Thai laws and developed the model for categorizing questions from webboards as the category of laws.     
-                    <br>    
-                    &emsp;&emsp;We collected questions and answers from webboards which reliably answered legislative problems from 6 websites on the internet. 
-                    We segment Thai words with Algorithm Conditional Random Fields, API servicing from the platform AI for Thai.
-                    Finally, we use Classes Label categorizing laws along questions found in web boards and propagated Legal Thai Dataset. We then develop classification model with the developed dataset.
-                    The Input of the model is texts or questions about laws, and the output is the probability of any questions were categorized in any categories of laws. Our model, LegalBERT – th accuracy is 94%.
-                    <br>    
-                    &emsp;&emsp;The main benefit from this development is the dataset of questions and answers for language processing of Thai laws (Dataset).
-                    They would be taken to develop continually for increasing the quantities of dataset so that the model would be more accurate. 
-                    It could reduce tasks of webboards and helped to categorize legislative questions orderly.
-                    People could search interesting questions more easily. It could help respondents to answer questions more quickly. 
-                    Besides, the developer API could categorize Thai laws and the results were showed in the category names.   
-
-
-                
-                </p>
-            </div>
-        </div>
-
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2">
-                <h3>Project poster</h3>
-                <hr>
-                <div class="text-center">
-                    <div style="position: relative">
-                        <img src="./LegalDoc/poster_new.png" height="1000px"><br>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <br>
-        <br>
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2">
-                <h3>รางวัลดาวรุ่งวิทยาศาสตร์รุ่นเยาว์ ประจำปีการศึกษา 2564 YRSS 2021 (YOUNG RISING STARS OF SCIENCE AWARD 2021)</h3>
-                <hr>
-            </div>
-        </div>
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2 text-center">
-                <ul class="nav nav-pills nav-justified">
-                    <li>
-                        <a href="https://youtu.be/Q5_Vgi7oNNY&amp;feature=youtu.be">   
-                            <img src="./LegalDoc/youtube_icon_dark.png" height="200px"><br>
-                            <h4><strong>Presentation Video</strong></h4>
-                        </a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <br>
-        <br>
-        <br>
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2">
-                <h4>รางวัลเหรียญเงินในสาขาวิทยาการคอมพิวเตอร์</h4>
-                 <hr>
-                <div class="text-center">
-                     <div style="position: relative">
-                        <img src="./LegalDoc/Kannika_YRSS2021.png" height="800px"><br>
-                     </div>
-                </div>
-            </div>
-        </div>
-        <br>
-        <br>
-        <br>  
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2"></div>
-        </div>
-        <div class="row">
-            <div class="col-md-8 col-md-offset-2">
-                <br>
-                The website template was borrowed from
-                <a href="http://mgharbi.com/">Michaël Gharbi</a>.
-                <p></p>
-            </div>
-        </div>
+<header><a class="brand" href="#project"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor"><circle cx="13" cy="16" r="12"/><circle cx="19" cy="16" r="12"/><circle cx="13" cy="16" r="9"/><circle cx="19" cy="16" r="9"/><circle cx="13" cy="16" r="6"/><circle cx="19" cy="16" r="6"/></svg>Moire Project</a><nav><a href="#abstract">Abstract</a><a href="#team">Research Team</a></nav></header>
+<main id="project">
+<section class="hero">
+<div>
+<small>Medical imaging &nbsp; / &nbsp; Deep learning</small>
+<h1><span class="title-line">A Task-Aware Deep Learning Model</span> <span class="title-line"><span class="assessment">for <em>Bone Age Assessment</em></span> from Moiré-Affected</span> <span class="title-line">Hand X-ray Images Captured with Smartphones</span></h1>
+<p class="title-th" lang="th">แบบจำลองการเรียนรู้เชิงลึกสำหรับการประเมินอายุกระดูกจากภาพเอกซเรย์มือที่มีลายมัวเร <span>จากการถ่ายด้วยสมาร์ทโฟน</span></p>
+<div class="actions">
+<a id="report" href="https://drive.google.com/drive/folders/1a-vM3-cQwgFKp91YqHGuiCspZuMDHRHE?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M5 2h9l5 5v15H5z M14 2v6h5M9 12h6m-6 4h6"/></svg>Report</a>
+<a href="https://github.com/evekrittaya/MoireHandX-rayProject_fork" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="m7 6-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg>GitHub Code</a>
+<button id="web"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M5 6.5h2"/></svg>Web App</button>
+</div>
+</div>
+<figure aria-label="Original hand X-ray compared with a smartphone photograph of the display">
+  <div class="devices">
+    <div class="desktop">
+      <div class="monitor">
+        <div class="scan"><img src="static/hand-comparison.png" width="1440" height="936" alt=""></div>
+        <div class="chin"></div>
+      </div>
+      <svg class="desk" viewBox="0 0 360 55">
+        <defs>
+          <linearGradient id="metal" x2="0" y2="1">
+            <stop stop-color="#758891"/><stop offset=".5" stop-color="#bccbd0"/><stop offset="1" stop-color="#eef5f5"/>
+          </linearGradient>
+        </defs>
+        <ellipse cx="180" cy="49" rx="89" ry="5" fill="#164753" opacity=".12"/>
+        <path d="M155 0h50l5 36 39 9v4H111v-4l39-9z" fill="#81969d"/>
+        <path d="M155 0h50l5 36 39 9H111l39-9z" fill="url(#metal)"/>
+      </svg>
     </div>
-
-
+    <div class="camera-hand">
+      <div class="wrist">
+        <img class="hand-art" src="static/camera-hand.png" width="1254" height="1254" alt="">
+        <img class="short-cuff" src="static/camera-hand.png" width="1254" height="1254" alt="">
+      </div>
+      <button class="camera-screen" type="button" aria-label="View enlarged smartphone photo" aria-haspopup="dialog">
+        <span class="scan"><img src="static/hand-comparison.png" width="1440" height="936" alt=""></span>
+        <span class="camera-button"></span>
+      </button>
+    </div>
+  </div>
+  <figcaption>
+    <div><strong>Original X-ray</strong><span>Computer display</span></div>
+    <div><strong>Smartphone photo</strong><span>With moiré artifacts</span></div>
+  </figcaption>
+</figure>
+</section>
+<section id="abstract" aria-labelledby="abstract-title">
+  <div class="abstract-head">
+    <h2 id="abstract-title"><span aria-hidden="true">“</span>Abstract</h2>
+    <button type="button" id="language" lang="en" aria-controls="abstract-th abstract-en">English</button>
+  </div>
+  <div class="summary" id="abstract-th" lang="th">
+<p>การประเมินอายุกระดูก (Bone Age Assessment: BAA) เป็นกระบวนการสำคัญทางคลินิกในการประเมินความสมบูรณ์ของโครงกระดูกและติดตามการเจริญเติบโตและพัฒนาการของเด็ก แม้ว่าแบบจำลองการเรียนรู้เชิงลึกจะมีประสิทธิภาพในการประเมินอายุกระดูกแบบอัตโนมัติ แต่ความแม่นยำของแบบจำลองอาจลดลงเมื่อนำไปประยุกต์ใช้กับภาพเอกซเรย์มือที่ถ่ายจากหน้าจอแสดงผลด้วยสมาร์ทโฟน เนื่องจากการเกิดลายมัวเร (Moiré Artifacts) ซึ่งรบกวนรายละเอียดของภาพ งานวิจัยนี้มีวัตถุประสงค์เพื่อพัฒนาแบบจำลองการเรียนรู้เชิงลึกที่คำนึงถึงงานปลายทาง (Task-Aware Deep Learning) เรียกว่า BAA-Aware Model เพื่อเพิ่มความแม่นยำและความทนทานของแบบจำลองในการประเมินอายุกระดูกจากภาพเอกซเรย์มือที่มีลายมัวเร</p>
+<p>แบบจำลองที่นำเสนอใช้สถาปัตยกรรม EfficientNet-B7 เป็นโครงสร้างพื้นฐานร่วมกับข้อมูลเพศในการทำนายอายุกระดูก โดยนำแบบจำลองตั้งต้นมาฝึกเพิ่มเติมด้วยคู่ภาพเอกซเรย์ต้นฉบับและภาพที่มีลายมัวเร ทั้งภาพลายมัวเรจริงและภาพลายมัวเรสังเคราะห์ พร้อมออกแบบฟังก์ชันการสูญเสียที่คำนึงถึงงานปลายทาง ประกอบด้วย Moiré Age Loss, Clean Age Loss, Consistency Loss และ Augmentation Loss เพื่อลดความคลาดเคลื่อนในการทำนายและรักษาความสอดคล้องของผลการทำนายภายใต้สภาวะของภาพที่แตกต่างกัน โดยเปรียบเทียบประสิทธิภาพของแบบจำลองที่นำเสนอกับแบบจำลองตั้งต้น (Baseline Model) และแบบจำลองตั้งต้นที่ใช้ภาพผ่านกระบวนการกำจัดลายมัวเรด้วย ESDNet ประเมินประสิทธิภาพด้วยวิธีการตรวจสอบไขว้แบบ 10 ส่วน (10-Fold Cross-Validation) และชุดข้อมูลทดสอบอิสระ รวมถึงชุดข้อมูลทดสอบเพิ่มเติมจำนวน 300 คู่ภาพ โดยใช้ค่าความคลาดเคลื่อนสัมบูรณ์เฉลี่ย (MAE) และรากที่สองของค่าความคลาดเคลื่อนกำลังสองเฉลี่ย (RMSE) เป็นตัวชี้วัดหลัก นอกจากนี้ ยังศึกษาผลขององค์ประกอบต่าง ๆ ของแบบจำลองด้วยวิธี Ablation Study</p>
+<p>ผลที่คาดว่าจะได้รับคือแบบจำลองที่มีความทนทานต่อลายมัวเร สามารถประเมินอายุกระดูกจากภาพเอกซเรย์มือที่ถ่ายด้วยสมาร์ทโฟนได้อย่างแม่นยำยิ่งขึ้น พร้อมทั้งรักษาประสิทธิภาพในการประเมินอายุกระดูกจากภาพเอกซเรย์ต้นฉบับ ซึ่งจะช่วยสนับสนุนการประยุกต์ใช้ระบบประเมินอายุกระดูกแบบอัตโนมัติในสถานพยาบาลที่มีข้อจำกัดด้านทรัพยากร</p>
+  </div>
+  <div class="summary" id="abstract-en" lang="en" hidden>
+<p>Bone age assessment (BAA) is an important clinical procedure for evaluating skeletal maturity and monitoring growth and development in children. Although deep learning models have demonstrated promising performance in automated bone age assessment, their accuracy may deteriorate when applied to hand X-ray images captured from digital displays using smartphones due to the presence of moiré artifacts. This study aims to develop a task-aware deep learning model, referred to as the BAA-Aware Model, to improve the accuracy and robustness of bone age assessment under moiré-affected conditions.</p>
+<p>The proposed approach employs EfficientNet-B7 as the backbone architecture and incorporates sex information into the prediction process. The model will be fine-tuned using paired original and moiré-affected hand X-ray images, incorporating both real and synthetic moiré artifacts. A task-aware loss function consisting of Moiré Age Loss, Clean Age Loss, Consistency Loss, and Augmentation Loss is designed to minimize prediction errors while maintaining consistency across different image conditions. The proposed model will be compared with a baseline model and a baseline model incorporating ESDNet for moiré removal. Model performance will be evaluated using 10-fold cross-validation and independent testing, including an additional dataset of 300 image pairs. Mean Absolute Error (MAE) and Root Mean Squared Error (RMSE) will be used as the primary evaluation metrics. Furthermore, ablation studies will be conducted to investigate the contribution of individual model components.</p>
+<p>The proposed model is expected to improve the robustness of automated bone age assessment while preserving prediction accuracy on original radiographs, potentially supporting the application of smartphone-based bone age assessment in resource-limited healthcare settings.</p>
+  </div>
+  <p class="keywords"><strong>Keywords</strong> · Bone Age Assessment, Deep Learning, Moiré Artifacts, Task-Aware Learning, EfficientNet-B7, Smartphone Photography</p>
+</section>
+<section id="team"><h2>Research Team</h2>
+<div class="members">
+  <article>
+    <div class="portrait" aria-hidden="true">BS<span class="boonyarat" style="background-image:url('static/team/boonyarat.jpg')"></span></div>
+    <small>Student 01</small>
+    <h3>Boonyarat Senjan</h3>
+  </article>
+  <article>
+    <div class="portrait" aria-hidden="true">KN<span class="krittaya" style="background-image:url('static/team/krittaya.jpg')"></span></div>
+    <small>Student 02</small>
+    <h3>Krittaya Nikornkul</h3>
+  </article>
+  <article>
+    <div class="portrait" aria-hidden="true">PW<span class="pitchaya" style="background-image:url('static/team/pitchaya.jpg')"></span></div>
+    <small>Advisor</small>
+    <h3>Pitchaya Wiratchotisatian</h3>
+  </article>
+</div>
+</section>
+</main>
+<dialog aria-labelledby="heading"><h2 id="heading"></h2><p></p><form method="dialog"><button>Close</button></form></dialog>
+<dialog id="photo-view" aria-labelledby="photo-title">
+  <form method="dialog"><strong id="photo-title">Moiré artifacts</strong>
+    <button type="button" id="zoom" lang="th">ขยาย 2×</button>
+    <button aria-label="Close" autofocus>✕</button>
+  </form>
+  <div class="photo-scroll" tabindex="0"><div class="scan"><img src="static/hand-comparison.png" alt="Smartphone photograph of the hand radiograph with moiré bands"></div></div>
+</dialog>
 </body></html>
