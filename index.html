@@ -6,6 +6,8 @@
 <title>Moire Project | Bone Age Assessment</title>
 <link rel="stylesheet" href="static/style.css">
 <script defer src="static/main.js"></script>
+<link rel="stylesheet" href="static/research.css">
+<script defer src="static/research.js"></script>
 </head>
 <body>
 <header><a class="brand" href="#project"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" stroke="currentColor"><circle cx="13" cy="16" r="12"/><circle cx="19" cy="16" r="12"/><circle cx="13" cy="16" r="9"/><circle cx="19" cy="16" r="9"/><circle cx="13" cy="16" r="6"/><circle cx="19" cy="16" r="6"/></svg>Moire Project</a><nav><a href="#abstract">Abstract</a><a href="#team">Research Team</a></nav></header>
@@ -73,6 +75,23 @@
   </div>
   <p class="keywords"><strong>Keywords</strong> · Bone Age Assessment, Deep Learning, Moiré Artifacts, Task-Aware Learning, EfficientNet-B7, Smartphone Photography</p>
 </section>
+<section lang="th" id="steps"><small>02 &nbsp; / &nbsp; IMAGE PREPARATION</small><h2>From screen to model</h2><p>เมื่อส่งภาพจากระบบจัดเก็บภาพทางการแพทย์เข้าโมเดลโดยตรงไม่ได้ งานนี้ศึกษาการใช้ภาพถ่ายหน้าจอจากสมาร์ทโฟนร่วมกับข้อมูลเพศเพื่อประเมินอายุกระดูกเป็นเดือน</p>
+<div class="lab"><div id="frame" role="img"></div><div><div id="choices"></div><h3 id="title"></h3><p id="note" aria-live="polite"></p><button id="next">ขั้นตอนถัดไป →</button></div></div></section>
+
+<section lang="th" id="ablation">
+<h2>Model Comparison</h2>
+<p>เปรียบเทียบแบบจำลอง 4 รูปแบบ เพื่อศึกษาผลของการฝึกเพิ่มเติม ฟังก์ชันการสูญเสีย และภาพมัวเรสังเคราะห์</p>
+<table aria-label="การพัฒนาแบบจำลอง M0 ถึง M3">
+<thead><tr><th scope="col">แบบจำลอง</th><th scope="col">ลักษณะการพัฒนา</th></tr></thead>
+<tbody>
+<tr><th scope="row">M0</th><td>Baseline EfficientNet-B7 ที่ยังไม่ได้ฝึกเพิ่มเติม</td></tr>
+<tr><th scope="row">M1</th><td>ฝึกต่อจาก M0 ด้วย Real Moiré และ Loss เดิม</td></tr>
+<tr><th scope="row">M2</th><td>ฝึกต่อจาก M0 ด้วย Real Moiré และ Loss ที่เสนอ</td></tr>
+<tr><th scope="row">M3</th><td>ฝึกต่อจาก M0 ด้วย Real + Synthetic Moiré และ Loss ที่เสนอ</td></tr>
+</tbody></table>
+<div class="compare"><h3>วัตถุประสงค์ของการเปรียบเทียบ</h3>
+<div class="grid"><div><b>M0 → M1</b>ผลของการฝึกด้วยภาพมัวเรจริง</div><div><b>M1 → M2</b>ผลของ Loss ที่เสนอ</div><div><b>M2 → M3</b>ผลของการเพิ่มภาพมัวเรสังเคราะห์</div></div></div>
+<p class="note"><strong>เงื่อนไขการฝึก</strong> &nbsp; M1, M2 และ M3 ต่างเริ่มฝึกอย่างอิสระจากน้ำหนัก M0 ชุดเดียวกัน โดยคงเงื่อนไขการฝึกอื่นให้เหมือนกัน ลูกศรแสดงคู่ที่นำมาเปรียบเทียบ</p></section>
 <section id="team"><h2>Research Team</h2>
 <div class="members">
   <article>
@@ -102,3 +121,4 @@
   <div class="photo-scroll" tabindex="0"><div class="scan"><img src="static/hand-comparison.png" alt="Smartphone photograph of the hand radiograph with moiré bands"></div></div>
 </dialog>
 </body></html>
+
