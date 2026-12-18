@@ -28,3 +28,63 @@
 #ablation td{text-align:left}
 #ablation .compare{padding:15px}
 }
+#framework {
+    padding: 46px 0;
+    border-top: 1px solid var(--line);
+    line-height: 1.7;
+}
+
+#framework h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    line-height: 1.15;
+    color: var(--ink);
+    margin: 18px 0 30px;
+    letter-spacing: -0.05em;
+}
+
+#framework p {
+    color: #38577c;
+    margin: 18px 0;
+}
+
+.workflow {
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+    border: 1px solid #cedff3;
+    border-radius: 24px;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(9, 41, 88, 0.06);
+}
+
+.workflow img {
+    display: block;
+    width: 100%;
+    max-width: 950px;
+    height: auto;
+    margin: auto;
+    cursor: zoom-in;
+    transition: transform 0.3s ease;
+}
+
+.workflow img:hover {
+    transform: scale(1.015);
+}
+
+.workflow figcaption {
+    margin-top: 20px;
+    font-size: 15px;
+    color: #38577c;
+    font-style: italic;
+}
+
+@media (max-width: 768px) {
+    .workflow {
+        padding: 10px;
+        border-radius: 16px;
+    }
+
+    .workflow figcaption {
+        font-size: 13px;
+    }
+}
